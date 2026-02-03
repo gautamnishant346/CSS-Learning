@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+   display: flex;
+   background-color: aqua;
+   padding: 5px;
+   gap: 5px;
+}
+.Box{
+    height: 300px;
+    width: 200px;
+}
+.first{
+    background-color: orange;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.child{
+    height: 150px;
+    background-color: red;
+}

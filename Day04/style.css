@@ -1,0 +1,50 @@
+.container{
+    background-color: antiquewhite;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    gap: 10px;
+     align-items: center;
+    justify-content: center; 
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+
+    /*justify-content main axis ka around kam krta ha
+      align items work around cross axis
+
+     1. flex ki direction jb row hogi tb horizontal wali main axis,vertical cross
+     2. jb direction column hogi tb vertical wali main axis,horizontal cros
+
+    */
+    /* justify-content: space-evenly; */
+    /* justify-content: end; */
+}
+.box{
+    height: 100px;
+    width: 100px;
+}
+.first{
+    background-color: orange;
+    /*flex-grow: 1; 
+     flex-grow bche hue space ko consume krta ha
+    */
+    /* flex-basis: 200px; */
+    /*
+     1. agar flex-direction row ha to width increase hogi
+     2. flex-direction column ha to height increase hogi
+    */
+}
+.second{
+    background-color: green;
+    /* flex-grow: 2; */
+    flex-shrink: 4;
+}
+.third{
+    background-color: red;
+    /* flex-grow: 3; */
+    align-self: flex-start;
+}
+.fourth{
+    background-color: chartreuse;
+}

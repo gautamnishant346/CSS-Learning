@@ -1,0 +1,28 @@
+h1{
+    background-color: lightblue;
+    border: 2px solid red;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+    box-sizing: content-box;
+    display: inline-block;
+}
+h2{
+    background-color: lightcoral;
+    border: 2px solid green;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+    display: inline-block;
+}
+span{
+    /* display: block; */
+     background-color: aqua; 
+    height: 100px;
+    width: 100px;
+    margin-left: 50px;
+    padding-left: 50px;
+}

@@ -1,0 +1,24 @@
+body{
+    /* background-color: black; */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+   /* height: 200px;
+    width: 200px;
+    background-color: yellow;*/
+    /*box-shadow: 10px -10px blue;  offset of x offset of y*/
+    /* box-shadow: 20px 20px 10px 10px blue; */
+    /*offset-x offset-y blur spread-radius(har traf sa bdegi radius)*/
+    /* box-shadow: inset 10px 10px blue; */
+    /*border-radius: 50%;
+    box-shadow: 0px 0px 10px 10px red;*/
+}
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    overflow: scroll;
+}

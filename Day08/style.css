@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    gap: 20px;
+    perspective: 800px;
+    /*
+    1. perspective depth btata ha
+    2. use to access z-axis
+    */
+}
+.box{
+  height: 150px;
+  width: 150px;
+  background-color: orange;
+  cursor: pointer;
+  /* transform: rotate(40deg); */
+  /* transform: skew(30deg); */
+  /* transition-property: all;
+  transition-duration: 3s;
+  transition-timing-function: ease-in;
+  transition-delay: 2s; */
+  /* transition: all 3s ease-in 2s; */
+  /* transition: all 3s; */
+  color: white;
+  font-size: 50px;
+  animation: moving 3s infinite linear;
+}
+.box:hover{
+    /* background-color: purple;
+    height: 300px;
+    width: 300px; */
+    /* transform: scaley(2); */
+    /* transform: translate(100px, 200px); */
+    /* transform: translateX(200px); */
+    /* transform: translatey(200px); */
+    /* transform: translateZ(200px); */
+    /* transform: rotatex(90deg); */
+}
+@keyframes moving {
+    from{
+       transform: rotate(0deg);
+    }
+    to{
+       transform: rotate(360deg);
+    }
+}
+/* p{
+    color: white;
+    font-size: 30px;
+    opacity: 0.5;
+} */

@@ -1,0 +1,53 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+h1{
+    background-color: aqua;
+    padding: 20px;
+    height: 300px;
+    width: 300px;
+    border: 10px solid orangered;
+    box-sizing: content-box;
+    /*box-sizing isma content wala ha*/
+
+    /* display: inline; */
+    /* display: inline-block; */
+
+}
+h2{
+    background-color: lightslategrey;
+    padding: 20px;
+    border: 10px solid black;
+    height: 300px;
+    width: 300px;
+    box-sizing: border-box;
+    /*jb box-sizing ko border-box ko mark krta ha to us time jo height aur width 
+      hoti ha vo sirf content ki nhi hoti ha usma content,padding,border
+       sb include hota ha*/
+
+    /*Border-box=border-width+padding-width+content-width=width
+      content-box=content-width*/
+
+    /* display: inline-block; */
+}
+span{
+
+    /* height: 200px;
+    width: 200px; */
+    
+    /* padding: 20px;
+    margin: 20px; */
+
+    /* margin-bottom: 100px;
+    padding-top: 50px; */
+   /*with background ya visually apply dikata ha lekin actually nhi hota ha.*/
+
+   background-color: pink;
+    padding-left: 30px;
+    margin-left: 30px;
+    height: 200px;
+    width: 200px;
+    /* display: block; */
+
+}

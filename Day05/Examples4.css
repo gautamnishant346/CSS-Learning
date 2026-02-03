@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    height: 100vh;
+}
+.container{
+   height: 800px;
+   width: 800px;
+   display: grid;
+   grid-template-rows: repeat(3,1fr);
+   grid-template-columns: repeat(4,1fr);
+   gap: 20px;
+   padding: 10px;
+}
+.Box{
+    background-color: rgb(255, 44, 44);
+}

@@ -1,0 +1,72 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    background-color: black;
+    /* position: relative; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    box-shadow: 0px 0px 40px yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); */
+    animation: moving 5s linear infinite;
+    border-radius: 50%;
+}
+/* @keyframes moving {
+    from{
+      transform: rotate(0deg) translate(200px) rotate(0deg);
+    }
+    to{
+      transform: rotate(360deg) translate(200px) rotate(-360deg);
+    }
+} */
+ @keyframes moving {
+    from{
+      transform: rotate(0deg);
+    }
+    to{
+      transform: rotate(360deg);
+    }
+}
+.mercury{
+    height: 90px;
+    width: 90px;
+    background-color: gray;
+    transform: translatex(400px);
+    border-radius: 50%;
+}
+.venus{
+    height: 90px;
+    width: 90px;
+    background-color: orangered;
+    transform: translatey(500px);
+    border-radius: 50%;
+}
+.earth{
+  height: 90px;
+  width: 90px;
+  background-color: skyblue;
+  transform: translatex(600px);
+  border-radius: 50%;
+}
+.mars{
+  height: 90px;
+  width: 90px;
+  background-color: red;
+  transform: translatex(700px);
+  border-radius: 50%;
+}

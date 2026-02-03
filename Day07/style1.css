@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.container{
+    height: 500px;
+    width: 800px;
+    background-color: lightgreen;
+    margin: 20px;
+    position: relative;
+}
+.box{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    height: 100px;
+    width: 100px;
+    background-color: chocolate;
+    border-radius: 50%;
+    animation: go 5s ease-in-out 1s infinite;
+}
+@keyframes go {
+    0%{
+      background-color: blueviolet;
+      top: 10px;
+      left: 10px;
+    }
+    25%{
+        background-color: red;
+        top: 10px;
+        left: 700px;
+    }
+    50%{
+        background-color: darkgoldenrod;
+        top: 400px;
+        left: 700px;
+    }
+    75%{
+        background-color: orangered;
+        left: 10px;
+        top: 400px;
+    }
+    100%{
+        background-color: yellow;
+        left: 10px;
+        top: 10px;
+    }
+}

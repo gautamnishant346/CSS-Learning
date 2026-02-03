@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    color: white;
+    font-size: 30px;
+}
+body{
+    background-color: black;
+}
+.container{
+    display: grid;
+    grid-template-rows: 1fr 1fr;  /*to stop overflow we use fraction*/
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+    background-color: aqua;
+    height: 400px;
+    width: 400px;
+}
+.first{
+    background-color: orange;
+}
+.second{
+   background-color: green;
+}
+.third{
+    background-color: chartreuse;
+}
+.fourth{
+   background-color: red;
+}

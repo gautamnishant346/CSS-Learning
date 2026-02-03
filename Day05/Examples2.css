@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    font-size: 30px;
+}
+.container{
+    height: 800px;
+    width: 800px;
+    display: grid;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+.Box{
+    background-color: rgb(80, 80, 242);
+}
+.Header{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.SideBar1{
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+.SideBar2{
+    grid-row-start: 1;
+    grid-row-end: 5;
+    grid-column: 4/5;
+}
+.Content1{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+.Footer{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}

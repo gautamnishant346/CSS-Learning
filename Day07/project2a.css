@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    height: 70px;
+    width: 800px;
+    background-color: rgba(255, 255, 255, 0.137);
+    border: 1px solid rgba(255, 255, 255, 0.096);
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+p{
+    color: white;
+    font-size: 30px;
+    margin-left: 100%;
+    /* animation-name: moving;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out; */
+
+    /*
+     Animation shorthand
+     animation: name duration timing-function delay iteration-count direction
+                 fill-count play-state
+    */
+    animation: moving 5s ease-in-out 1s infinite;
+
+}
+@keyframes moving {
+    from{
+      margin-left: 100%;
+    }
+    to{
+      margin-left: -100%;
+    }
+}

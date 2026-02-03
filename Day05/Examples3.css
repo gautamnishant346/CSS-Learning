@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    height: 100vh;
+    font-size: 30px;
+    font-weight: 400;
+}
+.container{
+    display: grid;
+    height: 800px;
+    width: 800px;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    
+}
+.Box{
+    background-color: rgb(88, 88, 238);
+}
+.First{
+    grid-row: 1/4;
+}
+.Second{
+  grid-column: 2/4;
+}
+.Sixth{
+    grid-row: 2/4;
+    grid-column: 4/5;
+}

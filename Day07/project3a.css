@@ -1,0 +1,90 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 500px;
+    width: 800px;
+    background-color: black;
+    position: relative;
+}
+.box{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+.first{
+    position: absolute;
+    top: 400px;
+    left: 200px;
+    background-color: red;
+    box-shadow: 0px 0px 20px red;
+    animation: moving1 3s linear 1s infinite;
+}
+.second{
+    position: absolute;
+    top: 400px;
+    left: 300px;
+    background-color: green;
+    box-shadow: 0px 0px 20px green;
+    animation: moving2 3s linear 1.5s infinite;
+}
+.third{
+    position: absolute;
+    top: 400px;
+    left: 400px;
+    background-color: yellow;
+    box-shadow: 0px 0px 20px yellow;
+    animation: moving3 3s linear 2s infinite;
+}
+.fourth{
+    position: absolute;
+    top: 400px;
+    left: 500px;
+    background-color: skyblue;
+    box-shadow: 0px 0px 20px skyblue;
+    animation: moving4 3s linear 3s infinite;
+}
+@keyframes moving1 {
+    0%{
+      top: 400px;
+      left: 200px;
+    }
+    50%{
+       top: 10px;
+    }
+}
+@keyframes moving2 {
+    0%{
+      top: 400px;
+      left: 300px;
+    }
+    50%{
+       top: 10px;
+    }
+}
+@keyframes moving3 {
+    0%{
+      top: 400px;
+      left: 400px;
+    }
+    50%{
+       top: 10px;
+    }
+}
+@keyframes moving4 {
+    0%{
+      top: 400px;
+      left: 500px;
+    }
+    50%{
+       top: 10px;
+    }
+}
