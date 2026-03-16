@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    color: white;
+    padding: 20px 8%;
+    position: relative;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+}
+.hamburger{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+.hamburger span{
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px;
+}
+
+/* Hero Section */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    gap: 40px;
+}
+.hero-text{
+    flex: 1;
+}
+.hero-text h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.hero-text p{
+    margin-bottom: 20px;
+}
+.hero-text button{
+    padding: 12px 24px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.hero-text button:active{
+    transform: scale(0.97);
+}
+.hero-img img{
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Features */
+
+.features{
+    display: flex;
+    gap: 20px;
+    padding: 60px 8%;
+    justify-content: center;
+}
+.card{
+    background: #f4f4f4;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    flex: 1;
+}
+
+/* Footer */
+
+footer{
+    background: #111;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .hero{
+    flex-direction: column;
+    text-align: center;
+  }    
+
+  .features{
+    flex-direction: column;
+  }
+
+  /* .navbar{
+    flex-direction: column;
+    gap: 10px;
+  } */
+  .hamburger{
+    display: flex;
+  }
+  .nav-links{
+    position: absolute;
+    top: 60px;
+    left: -100%;
+    width: 100%;
+    background: #111;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    transition: 0.3s;
+  }
+  .nav-links li{
+    margin: 15px 0;
+  }
+  .nav-links.active{
+    left: 0;
+  }
+  .hero-text h1{
+    font-size: 28px;
+  }
+}

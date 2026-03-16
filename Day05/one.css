@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 10px;
+    height: 100vh;
+}
+
+.container{
+    display: grid;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr  ;
+    height: 800px;
+    width: 800px;
+    gap: 20px;
+}
+.Box{
+    background-color: rgb(74, 74, 243);
+}
+.navbar{
+    grid-column: 1/4;
+}
+.sidebar{
+    grid-row: 2/4;
+}
+.content1{
+    grid-column: 2/4;
+}
+.footer{
+    grid-column: 1/4;
+}

@@ -1,0 +1,137 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    height: 100vh;
+    padding: 20px;
+    color: white;
+}
+.container{
+  height: 100%;
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-rows: 1fr 2fr 2fr;
+  margin: auto;
+}
+.navbar{
+    background-color: #2e2e2e;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.navbar .one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    font-size: 25px;
+    gap: 15px;
+    color: orange;
+    cursor: pointer;
+}
+.one input{
+    height: 40px;
+    width: 300px;
+    gap: 5px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    font-size: 20px;
+}
+.navbar h1{
+    font-size: 50px;
+    padding-left: 40px;
+    padding-top: 20px;
+}
+.navbar a{
+    text-decoration: none;
+    font-size: 30px;
+    padding-right: 40px;
+    padding-top: 30px;
+    color: rgb(50, 50, 229);
+}
+.content{
+    background-color: #3e3e3e;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.text-content{
+    height: 100%;
+    width: 50%;
+    /* border: 1px solid red; */
+}
+.text-content h1{
+    font-size: 75px;
+    margin-left: 100px;
+    margin-top: 2px;
+}
+.text-content p{
+   font-size: 20px;
+   margin-top: 8px;
+   margin-left: 100px;
+   margin-bottom: 20px;
+}
+.text-content button{
+    margin-left: 100px;
+    margin-bottom: 50px;
+    height: 40px;
+    width: 150px;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: rgb(4, 4, 199);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.text-content button:active{
+    transform: scale(0.97);
+}
+.image img{
+    height: auto;
+    width: 100%;
+    padding-right: 70px;
+    border-radius: 50%;
+}
+
+.footer{
+    background-color: #2e2e2e;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.foot h1{
+    font-size: 50px;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+.foot1 h1{
+    font-size: 50px;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+
+
+@media (max-width:768px){
+    .content{
+        flex-direction: column;
+        text-align: center;
+    }
+    .content .image{
+        padding-left: 80px;
+    }
+}
+@media (max-width:430px){
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
